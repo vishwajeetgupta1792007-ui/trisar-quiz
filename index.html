@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trisar Quiz | Test Your Knowledge</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HOME SCREEN
+    ========================== -->
+
+    <main class="app">
+
+        <section id="home-screen" class="screen active">
+
+            <div class="brand">
+                <div class="brand-icon">T</div>
+
+                <div>
+                    <h1>TRISAR <span>QUIZ</span></h1>
+                    <p>Challenge Your Knowledge</p>
+                </div>
+            </div>
+
+            <div class="home-content">
+
+                <div class="quiz-badge">
+                    🎯 100 MARKS CHALLENGE
+                </div>
+
+                <h2>Test Your Knowledge</h2>
+
+                <p class="description">
+                    Answer the questions, earn points and see
+                    how high you can score.
+                </p>
+
+                <div class="quiz-info">
+
+                    <div class="info-card">
+                        <span>📝</span>
+                        <strong>20</strong>
+                        <small>Questions</small>
+                    </div>
+
+                    <div class="info-card">
+                        <span>🎯</span>
+                        <strong>100</strong>
+                        <small>Total Marks</small>
+                    </div>
+
+                    <div class="info-card">
+                        <span>⏱️</span>
+                        <strong>10</strong>
+                        <small>Minutes</small>
+                    </div>
+
+                </div>
+
+                <button class="start-btn" id="start-btn">
+                    Start Quiz
+                    <span>→</span>
+                </button>
+
+            </div>
+
+<footer>
+    <p>© 2026 <strong>TRISAR.AV</strong> • TRISAR QUIZ</p>
+    <span>Built by <strong>Vishwajeet Gupta</strong></span>
+</footer>
+
+        </section>
+
+
+        <!-- =========================
+             QUIZ SCREEN
+        ========================== -->
+
+        <section id="quiz-screen" class="screen">
+
+            <header class="quiz-header">
+
+                <div class="quiz-brand">
+                    <strong>TRISAR</strong> QUIZ
+                </div>
+
+                <div class="timer">
+                    ⏱️ <span id="timer">10:00</span>
+                </div>
+
+            </header>
+
+
+            <!-- Progress -->
+
+            <div class="progress-area">
+
+                <div class="progress-text">
+                    <span>
+                        Question <strong id="question-number">1</strong>
+                        of 20
+                    </span>
+
+                    <span>
+                        <strong id="current-marks">0</strong>/100
+                    </span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress"></div>
+                </div>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <div class="question-card">
+
+                <span class="question-label">
+                    QUESTION
+                </span>
+
+                <h2 id="question">
+                    What is the capital of India?
+                </h2>
+
+                <div id="options" class="options">
+
+                    <button class="option">
+                        <span class="option-letter">A</span>
+                        <span>New Delhi</span>
+                    </button>
+
+                    <button class="option">
+                        <span class="option-letter">B</span>
+                        <span>Mumbai</span>
+                    </button>
+
+                    <button class="option">
+                        <span class="option-letter">C</span>
+                        <span>Kolkata</span>
+                    </button>
+
+                    <button class="option">
+                        <span class="option-letter">D</span>
+                        <span>Chennai</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quiz Bottom -->
+
+            <div class="quiz-bottom">
+
+                <span class="hint">
+                    Select one answer
+                </span>
+
+                <button id="next-btn" class="next-btn">
+                    Next
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             RESULT SCREEN
+        ========================== -->
+
+        <section id="result-screen" class="screen">
+
+            <div class="result-content">
+
+                <div class="result-icon">
+                    🏆
+                </div>
+
+                <p class="result-label">
+                    QUIZ COMPLETED
+                </p>
+
+                <h2>Your Result</h2>
+
+                <div class="score-circle">
+
+                    <div>
+                        <strong id="final-score">0</strong>
+                        <span>/ 100</span>
+                    </div>
+
+                </div>
+
+                <h3 id="result-message">
+                    Great Job!
+                </h3>
+
+                <div class="result-stats">
+
+                    <div>
+                        <strong id="correct-count">0</strong>
+                        <span>Correct</span>
+                    </div>
+
+                    <div>
+                        <strong id="wrong-count">0</strong>
+                        <span>Wrong</span>
+                    </div>
+
+                    <div>
+                        <strong id="percentage">0%</strong>
+                        <span>Percentage</span>
+                    </div>
+
+                </div>
+
+                <div class="result-buttons">
+
+                    <button id="restart-btn" class="start-btn">
+                        🔄 Try Again
+                    </button>
+
+                    <button id="home-btn" class="secondary-btn">
+                        🏠 Back to Home
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
